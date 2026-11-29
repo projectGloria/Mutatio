@@ -1,7 +1,7 @@
 id = "Mutatio"
 name = "Mutatio"
 version = "1.1.4"
-main_exe = "mutatio.exe"
+main_exe = "Mutatio.exe"
 icon = "Mutatio.ico"
 accent = "#3B9EFF"
 description = "Ultra-lightweight Windows taskbar appearance engine."

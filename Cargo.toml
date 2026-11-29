@@ -7,7 +7,7 @@ description = "Next-generation, ultra-lightweight taskbar appearance engine for 
 license = "MIT"
 readme = "README.md"
 build = "build.rs"
-default-run = "mutatio"
+default-run = "Mutatio"
 
 [build-dependencies]
 embed-resource = "3"
@@ -46,3 +46,7 @@ lto = true
 codegen-units = 1
 panic = "abort"
 strip = true
+
+[[bin]]
+name = "Mutatio"
+path = "src/main.rs"
